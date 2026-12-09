@@ -20,7 +20,9 @@ export async function POST(req: Request) {
     steps.push('schema ready');
 
     const sql = fs.readFileSync(path.join(process.cwd(), 'prisma', 'setup.sql'), 'utf8');
-    const stmts = sql.split(/;\s*\n/).map((s) => s.trim()).filter((s) => s && !s.startsWith('--'));
+    const stmts = sql.split(/;\s*\n/)
+      .map((s) => s.split('\n').filter((l) => !l.trim().startsWith('--')).join('\n').trim())
+      .filter(Boolean);
     let created = 0, skipped = 0;
     for (const s of stmts) {
       try { await prisma.$executeRawUnsafe(s); created++; }
