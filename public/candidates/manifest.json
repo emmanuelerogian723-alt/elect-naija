@@ -1,0 +1,120 @@
+{
+  "tinubu": {
+    "status": "ok",
+    "file": "tinubu.jpg",
+    "title": "Bola Tinubu",
+    "source": "https://en.wikipedia.org/wiki/Bola_Tinubu",
+    "bytes": 42490,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "atiku": {
+    "status": "ok",
+    "file": "atiku.jpg",
+    "title": "Atiku Abubakar",
+    "source": "https://en.wikipedia.org/wiki/Atiku_Abubakar",
+    "bytes": 31659,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "obi": {
+    "status": "ok",
+    "file": "obi.jpg",
+    "title": "Peter Obi",
+    "source": "https://en.wikipedia.org/wiki/Peter_Obi",
+    "bytes": 24912,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "kwankwaso": {
+    "status": "ok",
+    "file": "kwankwaso.jpg",
+    "title": "Rabiu Kwankwaso",
+    "source": "https://en.wikipedia.org/wiki/Rabiu_Kwankwaso",
+    "bytes": 28774,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "amaechi": {
+    "status": "ok",
+    "file": "amaechi.jpg",
+    "title": "Rotimi Amaechi",
+    "source": "https://en.wikipedia.org/wiki/Rotimi_Amaechi",
+    "bytes": 37741,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "shettima": {
+    "status": "ok",
+    "file": "shettima.jpg",
+    "title": "Kashim Shettima",
+    "source": "https://en.wikipedia.org/wiki/Kashim_Shettima",
+    "bytes": 55913,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "makinde": {
+    "status": "ok",
+    "file": "makinde.jpg",
+    "title": "Seyi Makinde",
+    "source": "https://en.wikipedia.org/wiki/Seyi_Makinde",
+    "bytes": 76972,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "sowore": {
+    "status": "ok",
+    "file": "sowore.jpg",
+    "title": "Omoyele Sowore",
+    "source": "https://en.wikipedia.org/wiki/Omoyele_Sowore",
+    "bytes": 22098,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "duke": {
+    "status": "no-photo",
+    "title": "Donald Duke"
+  },
+  "adebayo": {
+    "status": "ok",
+    "file": "adebayo.jpg",
+    "title": "Adewole Adebayo",
+    "source": "https://en.wikipedia.org/wiki/Adewole_Adebayo",
+    "bytes": 20749,
+    "license": "",
+    "license_url": "",
+    "author": "",
+    "page": ""
+  },
+  "okereke": {
+    "status": "error",
+    "title": "Chibuzo Okereke",
+    "error": "no Wikipedia article found"
+  },
+  "omoaje": {
+    "status": "error",
+    "title": "Rufai Adekunle Omo-Aje",
+    "error": "no Wikipedia article found"
+  },
+  "onor": {
+    "status": "error",
+    "title": "Sandy Onor",
+    "error": "no Wikipedia article found"
+  }
+}

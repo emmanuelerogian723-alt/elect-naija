@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --ink:#0B1020; --emerald:#00A86B; --flame:#FF6B00; --violet:#7C3AED; }
+html, body { background:#F5F7FB; color:var(--ink); }
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+.hero-grad { background:
+  radial-gradient(1200px 500px at 10% -10%, rgba(0,168,107,.28), transparent 60%),
+  radial-gradient(900px 420px at 90% 0%, rgba(124,58,237,.25), transparent 55%),
+  radial-gradient(700px 380px at 50% 110%, rgba(255,107,0,.18), transparent 60%),
+  #0B1020; }
+.card { @apply bg-white rounded-2xl shadow-card border border-black/5; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-semibold text-sm transition; }
+.btn-primary { @apply btn text-white; background: linear-gradient(135deg,#00A86B,#00c07c); }
+.btn-primary:hover { filter: brightness(1.05); }
+.btn-flame { @apply btn text-white; background: linear-gradient(135deg,#FF6B00,#ff8a3d); }
+.btn-ghost { @apply btn bg-white border border-black/10 hover:border-black/20; }
+.chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold; }
+.num { font-variant-numeric: tabular-nums; }
+
+/* --- disclaimer bar: unmissable, on every page --- */
+.inecBar{
+  background:linear-gradient(90deg,#0B1020,#241245);
+  color:#fff;font-size:12.5px;line-height:1.45;
+  padding:10px 16px;text-align:center;
+}
+.inecBar strong{color:#FFC24B;letter-spacing:.04em}
+
+/* --- motion: sharp, short, purposeful --- */
+@keyframes riseIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes popIn{0%{transform:scale(.86);opacity:0}60%{transform:scale(1.03)}100%{transform:scale(1);opacity:1}}
+@keyframes floatUp{0%{opacity:0;transform:translateY(0) scale(.6)}25%{opacity:1}100%{opacity:0;transform:translateY(-120px) scale(1.25)}}
+@keyframes shimmer{0%{background-position:-200% 0}100%{background-position:200% 0}}
+@keyframes pulseRing{0%{box-shadow:0 0 0 0 rgba(0,168,107,.45)}70%{box-shadow:0 0 0 16px rgba(0,168,107,0)}100%{box-shadow:0 0 0 0 rgba(0,168,107,0)}}
+.rise{animation:riseIn .45s cubic-bezier(.2,.8,.2,1) both}
+.pop{animation:popIn .35s cubic-bezier(.2,.9,.2,1) both}
+.pulse{animation:pulseRing 2.2s ease-out infinite}
+.stagger>*{animation:riseIn .5s cubic-bezier(.2,.8,.2,1) both}
+.stagger>*:nth-child(1){animation-delay:.04s}
+.stagger>*:nth-child(2){animation-delay:.09s}
+.stagger>*:nth-child(3){animation-delay:.14s}
+.stagger>*:nth-child(4){animation-delay:.19s}
+.stagger>*:nth-child(5){animation-delay:.24s}
+.stagger>*:nth-child(6){animation-delay:.29s}
+@media (prefers-reduced-motion: reduce){.rise,.pop,.stagger>*{animation:none}}
+
+/* ── Elect Naija: sharp square system (white, black, green) ─────────────── */
+:root{
+  --en-black:#0B0B0C; --en-white:#FFFFFF; --en-green:#0A7A43; --en-green-lt:#E6F4EC;
+  --en-lime:#16A34A; --en-line:#111111; --en-mute:#6B6B73; --en-paper:#FAFAF7;
+}
+.en-sq{border-radius:0}
+.en-card{background:var(--en-white);border:1.5px solid var(--en-line);box-shadow:6px 6px 0 var(--en-black);}
+.en-card-flat{background:var(--en-white);border:1.5px solid var(--en-line);}
+.en-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  background:var(--en-black);color:var(--en-white);border:1.5px solid var(--en-black);
+  padding:.85rem 1.25rem;font-weight:800;letter-spacing:.02em;text-transform:uppercase;
+  font-size:.8rem;border-radius:0;transition:transform .08s linear,box-shadow .08s linear;}
+.en-btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--en-green)}
+.en-btn:active{transform:translate(0,0);box-shadow:none}
+.en-btn-green{background:var(--en-green);border-color:var(--en-green);color:#fff}
+.en-btn-green:hover{box-shadow:4px 4px 0 var(--en-black)}
+.en-btn-ghost{background:var(--en-white);color:var(--en-black)}
+.en-tag{display:inline-block;border:1.5px solid var(--en-line);background:var(--en-white);
+  padding:.18rem .5rem;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;border-radius:0}
+.en-tag-green{background:var(--en-green);color:#fff;border-color:var(--en-green)}
+.en-tag-ink{background:var(--en-black);color:#fff}
+.en-bar{height:14px;border:1.5px solid var(--en-line);background:#fff;border-radius:0;overflow:hidden}
+.en-bar>i{display:block;height:100%;background:var(--en-green)}
+.en-bar>i.ink{background:var(--en-black)}
+.en-rule{height:1.5px;background:var(--en-black);width:100%}
+.en-grid{background-image:linear-gradient(var(--en-line) 1px,transparent 1px),linear-gradient(90deg,var(--en-line) 1px,transparent 1px);
+  background-size:28px 28px;opacity:.06}
+.en-display{font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-weight:900;letter-spacing:-.03em;line-height:.95}
+@keyframes enRise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.en-rise{animation:enRise .35s cubic-bezier(.2,.7,.2,1) both}
+.en-rise-1{animation-delay:.05s}.en-rise-2{animation-delay:.1s}.en-rise-3{animation-delay:.15s}
+
+/* ── phone and tablet fit ─────────────────────────────────────────── */
+img, svg { max-width: 100%; }
+@media (max-width: 640px) {
+  .en-display { font-size: clamp(1.9rem, 9vw, 2.6rem) !important; line-height: 1.02 !important; }
+  .en-btn { padding: .55rem .75rem !important; font-size: .72rem !important; }
+  h1 { font-size: clamp(1.6rem, 7vw, 2.1rem); }
+  h2 { font-size: clamp(1.25rem, 5.5vw, 1.6rem); }
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .mx-auto.max-w-6xl, .mx-auto.max-w-5xl { padding-left: .85rem; padding-right: .85rem; }
+}
+@media (min-width: 1280px) {
+  .mx-auto.max-w-6xl { max-width: 78rem; }
+}
