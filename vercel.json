@@ -1,1 +1,5 @@
-{ "buildCommand": "prisma generate && next build" }
+{
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://elect-naija.onrender.com/$1", "permanent": false }
+  ]
+}
