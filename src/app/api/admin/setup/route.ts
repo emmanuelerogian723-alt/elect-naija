@@ -30,8 +30,13 @@ export async function POST(req: Request) {
     }
     steps.push(`ddl: ${created} applied, ${skipped} already present`);
 
+    const used = new Set<string>();
     for (const name of STATES) {
-      const code = name === 'FCT' ? 'FC' : name.slice(0, 2).toUpperCase();
+      let code = name === 'FCT' ? 'FC' : name.slice(0, 2).toUpperCase();
+      if (used.has(code)) code = name.slice(0, 3).toUpperCase();
+      let n = 1;
+      while (used.has(code)) code = (name.slice(0, 2).toUpperCase() + n++);
+      used.add(code);
       await prisma.state.upsert({ where: { name }, update: {}, create: { name, code, isFct: name === 'FCT' } });
     }
     steps.push('states seeded');
